@@ -29,6 +29,8 @@ Ejecuta, en orden:
    `09_pareto_multiparadigma.png` y `docs/05_analisis_comparativo.md`
 5. `08_scatter_centroides.py` → `10_scatter_centroides.png` y
    `proyeccion_centroides.csv`
+6. `09_matriz_confusion_gaussiana.py` → `12_matriz_confusion_gaussiana.png`,
+   `matriz_confusion_gaussiana.csv` y `reporte_clasificacion_gaussiana.csv`
 
 Salida esperada (resumen):
 

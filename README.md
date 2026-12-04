@@ -76,9 +76,10 @@ proyecto_fuzzy_emg/
 │   ├── 06_barrido_m.py          ← sensibilidad del exponente m
 │   ├── 07_analisis_comparativo.py ← comparación multiparadigma
 │   ├── 08_scatter_centroides.py ← proyecciones 2D y centroides
-│   └── run_all.py               ← ejecuta 01 → 02 → 03 → 07 → 08
+│   ├── 09_matriz_confusion_gaussiana.py ← matriz de la variante de 5 gaussianas
+│   └── run_all.py               ← ejecuta 01 → 02 → 03 → 07 → 08 → 09
 ├── outputs/
-│   ├── figures/                 ← 11 figuras PNG (incluye el QR del repo)
+│   ├── figures/                 ← 12 figuras PNG (incluye el QR del repo)
 │   ├── metrics/                 ← CSV/JSON con métricas y matriz de confusión
 │   └── models/                  ← modelo FCM+TSK, reglas y pesos
 ├── docs/
@@ -88,7 +89,7 @@ proyecto_fuzzy_emg/
 │   ├── 04_preguntas_frecuentes.md ← cuestionario técnico
 │   └── 05_analisis_comparativo.md ← análisis comparativo (generado)
 └── referencias/
-    ├── scripts_originales/      ← 4 scripts originales + contexto + criterios de comparación
+    ├── scripts_originales/      ← 4 scripts originales (Myo, CNN-BiLSTM, servos)
     └── material_clase/          ← PDFs y tesis (solo local, no publicado)
 ```
 
@@ -99,8 +100,6 @@ cd proyecto_fuzzy_emg
 python -m pip install -r requirements.txt
 python src/run_all.py
 python src/06_barrido_m.py
-python src/07_analisis_comparativo.py
-python src/08_scatter_centroides.py
 python src/05_demo_inferencia.py
 python src/04_inferencia_tiempo_real.py --max-muestras 4000
 ```
@@ -120,8 +119,9 @@ git commit -m "Actualizar resultados del pipeline FCM + TSK"
 git push origin main
 ```
 
-La carpeta `referencias/material_clase/` (PDFs y tesis) y los textos de trabajo
-internos están excluidos mediante `.gitignore`: se conservan en local pero
+La carpeta `referencias/material_clase/` (PDFs y tesis), la carpeta
+`articulo_sbpo/` (borradores del artículo) y los textos de trabajo internos
+están excluidos mediante `.gitignore`: se conservan en local pero
 **no se publican**. Sí se publican los scripts originales, los datos, los
 resultados y la documentación técnica.
 

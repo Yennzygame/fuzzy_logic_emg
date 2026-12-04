@@ -21,6 +21,8 @@ excepto `barrido_m.csv` y su figura, que se generan con
   6 modelos de literatura (no comparables entre sí) y 6 locales (comparables).
 * `reporte_clasificacion.csv`: precisión/sensibilidad/F1 por gesto.
 * `matriz_confusion.csv`: 5×5 con etiquetas reales y predichas.
+* `matriz_confusion_gaussiana.csv` y `reporte_clasificacion_gaussiana.csv`:
+  matriz y métricas por gesto de la variante de 5 gaussianas ancladas.
 * `resumen.json`: métricas agregadas en un solo archivo.
 * `barrido_m.csv`: PC, PE y exactitud para $m\in[1{,}2,10]$.
 * `proyeccion_centroides.csv`: coordenadas PCA y LDA de los 5 centroides, con la
@@ -40,3 +42,5 @@ excepto `barrido_m.csv` y su figura, que se generan con
    reproducción local y marcando el umbral clínico de 100–125 ms
 10. Scatter de las ventanas de entrenamiento y los centroides FCM proyectados a
     2D con PCA y LDA
+11. Código QR del repositorio
+12. Matriz de confusión de la variante de 5 gaussianas ancladas + TSK (98,28 %)

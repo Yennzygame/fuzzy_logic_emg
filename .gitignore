@@ -9,9 +9,12 @@ outputs/models/*.keras
 outputs/models/*.h5
 outputs/models/*.tflite
 
-# Material de clase (PDFs y tesis): se conserva en local, NO se publica en GitHub
+# Borradores del artículo SBPO: solo en local, NO se publican
+articulo_sbpo/
+
+# Material de clase (PDFs y tesis): solo en local, NO se publica
 referencias/material_clase/
 
-# Textos de trabajo internos: se conservan en local, NO se publican en GitHub
+# Textos de trabajo internos: solo en local, NO se publican
 referencias/scripts_originales/contexto proyecto logica fuzzy.txt
 referencias/scripts_originales/comparacion_propuesta_notebooklm.txt
